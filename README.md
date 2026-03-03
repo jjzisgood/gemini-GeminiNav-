@@ -1,6 +1,7 @@
 # Gemini 对话导航栏浏览器扩展
 
 一个为 Gemini 网页端提供长对话导航栏的浏览器扩展，帮助用户快速定位到对话中的指定问题。
+<img width="2560" height="1118" alt="image" src="https://github.com/user-attachments/assets/5bb3c525-49ce-4a4c-b183-259f3a58a71f" />
 
 **支持浏览器**：Chrome、Edge、Brave、Opera 等所有基于 Chromium 内核的浏览器
 
@@ -85,4 +86,5 @@ project1/
 
 如需修改配置，可编辑 `content.js` 中的 `CONFIG` 对象：
 - `maxQuestionLength`：问题最大显示长度（默认50字符）
+
 
